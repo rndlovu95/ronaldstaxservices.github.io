@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About • Ronald’s Tax Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #ffffff;
+            color: #111;
+        }
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+            letter-spacing: 0.5px;
+        }
+        nav {
+            background: #111;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: silver;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: white;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #000;
+            text-align: center;
+        }
+        h2 {
+            color: #444;
+        }
+        .card {
+            background: #f5f5f5;
+            padding: 20px;
+            border-left: 5px solid silver;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+        footer {
+            background: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ronald’s Tax Services</h1>
+    <p>Professional • Reliable • Strategic</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="survey.html">Tax Survey</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h1>About Me</h1>
+    <div class="card">
+        <h2>Who I Am</h2>
+        <p>
+            My name is <strong>Ronald Ndlovu</strong>. I am an Accounting undergraduate with an MBA, 
+            currently working toward my <strong>Enrolled Agent (EA)</strong> certification.  
+            I hold an active <strong>PTIN</strong> and provide high-quality tax preparation and compliance 
+            services for individuals and small businesses.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>My Mission</h2>
+        <p>
+            My goal is simple: to help taxpayers feel confident, compliant, and financially prepared.  
+            Whether you are self-employed, a small business owner, or filing your individual 1040, I aim 
+            to make the tax process clear, accurate, and stress-free.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Why Clients Choose Me</h2>
+        <ul>
+            <li>Accurate and timely tax preparation</li>
+            <li>Personalized tax strategy tailored to your goals</li>
+            <li>Compliance-focused, detailed, and thorough</li>
+            <li>Affordable, transparent pricing</li>
+            <li>Professional service backed by education & experience</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Ronald’s Tax Services • Professional Tax Preparation</p>
+</footer>
+
+</body>
+</html>
