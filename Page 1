@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronald’s Tax Services</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background-color: #f4f4f4;
+            padding: 60px;
+            text-align: center;
+            border-bottom: 3px solid silver;
+        }
+        h1 { font-size: 40px; }
+        .section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        footer {
+            background-color: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Ronald’s Tax Services</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About & Credentials</a>
+        <a href="services.html">Services</a>
+        <a href="survey.html">Client Intake</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Your Trusted Tax Professional</h1>
+    <p>Professional tax preparation for individuals & small businesses. Schedule C, Business Tax, Compliance & Tax Strategy.</p>
+</div>
+
+<div class="section">
+    <h2>Welcome</h2>
+    <p>I help individuals and businesses confidently navigate their tax obligations. With an Accounting undergraduate background, an MBA, an active PTIN, and currently working toward becoming an Enrolled Agent, I provide accurate, reliable, and compliant tax solutions.</p>
+
+    <h3>✔ Individual tax filing (1040)  
+    ✔ Schedule C / Business Income  
+    ✔ Business tax returns  
+    ✔ Tax planning & strategy  
+    ✔ IRS compliance & assistance</h3>
+
+    <p>Prepare for tax season with confidence. Explore the pages above to learn more or begin your intake.</p>
+</div>
+
+<footer>
+    Ronald’s Tax Services © 2025  
+</footer>
+
+</body>
+</html>
