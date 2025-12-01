@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Survey • Ronald’s Tax Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #ffffff;
+            color: #111;
+        }
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        nav {
+            background: #111;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: silver;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: white;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        form {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 5px solid silver;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #aaa;
+        }
+        button {
+            margin-top: 20px;
+            background: black;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: silver;
+            color: black;
+        }
+        footer {
+            background: #000;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ronald’s Tax Services</h1>
+    <p>Client Intake Questionnaire</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="survey.html">Tax Survey</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Please Complete This Short Tax Intake Form</h2>
+    <p>This helps me prepare for your tax appointment and understand the services you need.</p>
+
+    <form action="https://formspree.io/f/maykgekz" method="POST">
+        <!-- Replace the above Formspree link with your own after creating your free account -->
+
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" required>
+
+        <label>What type of tax return do you need?</label>
+        <select name="return_type" required>
+            <option value="">Select one</option>
+            <option>1040 Individual</option>
+            <option>1040 + Schedule C (Self-Employed)</option>
+            <option>Small Business Return</option>
+            <option>Tax Strategy Consultation</option>
+            <option>Amended Return</option>
+        </select>
+
+        <label>Did you file last year?</label>
+        <select name="filed_last_year" required>
+            <option value="">Select one</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Any IRS letters, audits, or issues?</label>
+        <select name="irs_issues" required>
+            <option value="">Select one</option>
+            <option>No, everything is fine</option>
+            <option>Yes — I received letters</option>
+            <option>Yes — I need help responding</option>
+        </select>
+
+        <label>Tell me more about your tax situation (optional)</label>
+        <textarea name="details" rows="5"></textarea>
+
+        <button type="submit">Submit Survey</button>
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2025 Ronald’s Tax Services • Professional Tax Preparation</p>
+</footer>
+
+</body>
+</html>
